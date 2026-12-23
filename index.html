@@ -1055,9 +1055,9 @@ html, body {
                         <div style="font-weight: 800; color: var(--primary-cyan); margin-bottom: 8px;">🚀 스토리 참여 방법</div>
                         <div style="display: flex; flex-direction: column; gap: 8px;">
                             <div><b>STEP0 : 누구나 첫 스토리 개설 (무료)</b></div>
-                            <div><b>STEP1 : 집필 경쟁 (5일)</b><br><span style="color: var(--text-sub); font-size: 0.84rem;">회차당 최대 10명 무료 참여</span></div>
+                            <div><b>STEP1 : 무료 이어쓰기 참여 (5일)</b><br><span style="color: var(--text-sub); font-size: 0.84rem;">회차당 최대 10명 참여 (참가비 없음)</span></div>
                             <div><b>STEP2 : 열람 및 투표 (3일)</b><br><span style="color: var(--text-sub); font-size: 0.84rem;">누구나 열람 및 투표 (무료)</span></div>
-                            <div><b>STEP3 : 우승글 다음회차 확정 및 정산</b><br><span style="color: var(--text-sub); font-size: 0.84rem;">1등 작품이 공식 다음 회차로 이어집니다.</span></div>
+                            <div><b>STEP3 : 최다 득표작 다음 회차 확정</b><br><span style="color: var(--text-sub); font-size: 0.84rem;">1등 작품이 공식 스토리로 이어집니다.</span></div>
                             <div><b>STEP 4. 완결 보상(아카이브 구독 수익)</b><br><span style="color: var(--text-sub); font-size: 0.84rem;">지분 기준 : 작품 완결에 따른 권리 및 지분 배분<br>추가 보상(예정) : RWA/NFT 지분 획득</span></div>
                         </div>
                     </div>
@@ -1071,14 +1071,14 @@ html, body {
                 </div>
                 <div class="hub-action-btn-card" onclick="showRelayListView('write')">
                     <div>
-                        <div style="font-size: 0.98rem; font-weight: 800; color: var(--success-green); margin-bottom: 2px;">📖릴레이 참여 가능한 글목록 보기 <br>(<span id="relayWriteCountBadge">1건 진행 중</span>)</div>
+                        <div style="font-size: 0.98rem; font-weight: 800; color: var(--success-green); margin-bottom: 2px;">📖릴레이 참여 가능한 글목록 보기 <br>(<span id="relayWriteCountBadge">불러오는 중...</span>)</div>
                         <div style="font-size: 0.78rem; color: var(--text-sub);">집필 경쟁이 진행 중인 릴레이에 도전하세요.</div>
                     </div>
                     <div style="font-weight: 700; color: var(--success-green);">목록보기 ➔</div>
                 </div>
                 <div class="hub-action-btn-card" onclick="showRelayListView('vote')">
                     <div>
-                        <div style="font-size: 0.98rem; font-weight: 800; color: var(--warning-orange); margin-bottom: 2px;">🗳️릴레이 후보에 투표하기 <br>(<span id="relayVoteCountBadge">1건 진행 중</span>)</div>
+                        <div style="font-size: 0.98rem; font-weight: 800; color: var(--warning-orange); margin-bottom: 2px;">🗳️릴레이 후보에 투표하기 <br>(<span id="relayVoteCountBadge">불러오는 중...</span>)</div>
                         <div style="font-size: 0.78rem; color: var(--text-sub);">독자로 참여하여 마음에 드는 후보작에 투표하세요.</div>
                     </div>
                     <div style="font-weight: 700; color: var(--warning-orange);">투표소 ➔</div>
@@ -1109,24 +1109,23 @@ html, body {
                 </div>
 
                 <div id="relay-card-container" class="board-list-container">
-                <div class="relay-list-row-v2" onclick="handleListCardClick('card_1797288641212_0ab95b')">
+                <div class="relay-list-row-v2" onclick="handleListCardClick('card_1796748854216')">
                     <div class="relay-list-left">
                         <div class="relay-list-line1">
                             <span class="list-item-num-top">#1</span>
                             <span class="relay-list-nation">KR</span>
-                            <span class="relay-list-title">릴레이개설 테스트(테스트넷)</span>
+                            <span class="relay-list-title">무제 테스트</span>
                         </div>
                         <div class="relay-list-line2">
-                            <span style="color: var(--primary-cyan); font-weight: 700;">2화</span>
+                            <span style="color: var(--primary-cyan); font-weight: 700;">3화</span>
                             <span>·</span>
                             <span style="color: var(--success-green); font-weight: 700;">0/10 참여중</span>
                             <span>·</span>
-                            <span style="color: var(--warning-orange);">⏳ 04일 16:11:30</span>
+                            <span style="color: var(--warning-orange);">⏳ 00일 00:00:00</span>
                         </div>
                     </div>
-                    <button type="button" class="relay-list-action-box " onclick="event.stopPropagation(); handleListCardClick('card_1797288641212_0ab95b')">
+                    <button type="button" class="relay-list-action-box " onclick="event.stopPropagation(); handleListCardClick('card_1796748854216')">
                         <span class="relay-list-action-main">이어쓰기</span>
-                        <span class="relay-list-action-sub">무료</span>
                     </button>
                 </div>
             </div>
@@ -1159,7 +1158,7 @@ html, body {
                 </div>
                 <div class="hub-action-btn-card" onclick="showCreatorListView()">
                     <div>
-                        <div style="font-size: 0.98rem; font-weight: 800; color: var(--primary-cyan); margin-bottom: 2px;">📚오리지널 작품 연재중 목록보기<br>(<span id="creatorListCountBadge">현재 2건 연재 중</span>)</div>
+                        <div style="font-size: 0.98rem; font-weight: 800; color: var(--primary-cyan); margin-bottom: 2px;">📚오리지널 작품 연재중 목록보기<br>(<span id="creatorListCountBadge">불러오는 중...</span>)</div>
                         <div style="font-size: 0.78rem; color: var(--text-sub);">크리에이터들이 연재 중인 명작들을 탐색하세요.</div>
                     </div>
                     <div style="font-weight: 700; color: var(--primary-cyan);">목록보기 ➔</div>
@@ -1212,7 +1211,9 @@ html, body {
                     </div>
                     <span class="board-col-action" style="display: flex; flex-direction: column; gap: 4px; align-items: stretch; flex-shrink: 0;">
                         <button type="button" class="board-mini-btn" onclick="event.stopPropagation(); openCreatorReadModal('테스트 오리지널 (결제검증용)', 3, 'test_creator')">작품 보기</button>
-                        <button type="button" class="board-mini-btn" style="border-color: var(--success-green); color: var(--success-green); background: rgba(74,222,128,0.12);" onclick="event.stopPropagation(); toggleFollow('test_creator')">+ 팔로우</button>
+                        
+                <button type="button" class="board-mini-btn" style="border-color: var(--success-green); color: var(--success-green); background: rgba(74,222,128,0.12);" onclick="event.stopPropagation(); toggleFollow('test_creator')">+ 팔로우</button>
+            
                     </span>
                 </div>
             
@@ -1238,7 +1239,9 @@ html, body {
                     </div>
                     <span class="board-col-action" style="display: flex; flex-direction: column; gap: 4px; align-items: stretch; flex-shrink: 0;">
                         <button type="button" class="board-mini-btn" onclick="event.stopPropagation(); openCreatorReadModal('애국가', 2, 'wnalsdud88')">작품 보기</button>
-                        <button type="button" class="board-mini-btn" style="border-color: var(--success-green); color: var(--success-green); background: rgba(74,222,128,0.12);" onclick="event.stopPropagation(); toggleFollow('wnalsdud88')">+ 팔로우</button>
+                        
+                <button type="button" class="board-mini-btn" style="border-color: var(--success-green); color: var(--success-green); background: rgba(74,222,128,0.12);" onclick="event.stopPropagation(); toggleFollow('wnalsdud88')">+ 팔로우</button>
+            
                     </span>
                 </div>
             </div>
@@ -1888,7 +1891,6 @@ html, body {
             
             <!-- 3. 하단 액션 버튼 영역 (무료 이어쓰기 참가 / 투표 버튼 동적 생성) -->
             <div class="button-group" style="flex-direction: column;" id="integratedButtonContainer"></div>
-            <button type="button" class="btn btn-outline" style="border-color: var(--success-green); color: var(--success-green); margin-top: 8px;" onclick="openActiveRelayCommentRoom()">💬 작품 댓글 소통방 입장하기</button>
 
             <!-- 3-1. 슬롯 확보 시 바로 열리는 작성 창 -->
             <div id="integratedInlineEditor" style="display: none; margin-top: 10px; padding-top: 12px; border-top: 1px solid rgba(56,189,248,0.22);">
@@ -1913,9 +1915,12 @@ html, body {
                     <button type="button" class="btn btn-outline" style="flex: 1; margin-top: 0; padding: 10px;" onclick="saveInlineRelayDraft()">임시저장</button>
                     <button type="button" class="btn btn-primary" id="btn-inline-submit" style="flex: 1; margin-top: 0; padding: 10px;" disabled="" onclick="submitInlineRelayDraft()">제출하기</button>
                 </div>
+                <button type="button" class="btn btn-outline" style="width:100%; border-color: var(--success-green); color: var(--success-green); margin-top: 8px;" onclick="openActiveRelayCommentRoom()">💬 작품 댓글 소통방 입장하기</button>
             </div>
-            
-            <!-- 고정 하단 버튼 (중복 제거 완료) -->
+
+            <!-- 목록 전용 댓글 버튼: 닫기 바로 위 -->
+            <button type="button" id="integratedListCommentRoomButton" class="btn btn-outline" style="width:100%; border-color: var(--success-green); color: var(--success-green); margin-top: 8px;" onclick="openActiveRelayCommentRoom()">💬 작품 댓글 소통방 입장하기</button>
+            <!-- 고정 하단 버튼 -->
             <button class="btn btn-outline" style="margin-top: 8px;" onclick="closeRelayDetailModal()">닫기</button>
         </div>
     </div>
@@ -2094,8 +2099,11 @@ html, body {
             return Array.from(clean).slice(0, CONTENT_LIMITS.PAYMENT_MEMO_MAX).join('');
         }
         const CURRENCY_UNIT = "Pi";
-        // 파이 브라우저 운영 도메인(deepbluesea6287.pinet.com) 및 배포 도메인에서는 메인넷(false)으로 전환
-        const PI_SANDBOX_MODE = !['deepbluesea6287.pinet.com', 'deep-blue-sea-pi.github.io'].includes(window.location.hostname);
+        // PiNet에 배포된 앱은 Sandbox가 아닌 운영 SDK 모드로 초기화합니다.
+        // PiNet 프레임 내부에서는 hostname이 GitHub Pages로 보일 수 있으므로
+        // window.location.hostname으로 Testnet/Mainnet을 판별하지 않습니다.
+        const PI_HOSTNAME = String(window.location.hostname || '').toLowerCase();
+        const PI_SANDBOX_MODE = false;
         const BACKEND_URL = "https://deep-blue-server.onrender.com";
 
         try {
@@ -2107,16 +2115,13 @@ html, body {
         }
 
         async function authenticatePiWithPayments() {
-            if (typeof Pi === "undefined" || !Pi.authenticate) {
-                throw new Error("Pi SDK authenticate를 사용할 수 없습니다.");
+            // 결제 직전에는 토큰뿐 아니라 앱 내부 사용자명/UID까지 함께 동기화합니다.
+            if (typeof initPiAuth !== "function") {
+                throw new Error("Pi 로그인 초기화 함수를 사용할 수 없습니다.");
             }
-            const incompleteHandler = typeof onIncompletePaymentFound === "function"
-                ? onIncompletePaymentFound
-                : (payment) => console.log("미완료 결제 확인:", payment);
-
-            const authResult = await Pi.authenticate(["username", "payments"], incompleteHandler);
-            if (typeof piAccessToken !== "undefined" && authResult?.accessToken) {
-                piAccessToken = authResult.accessToken;
+            const authResult = await initPiAuth({ silent: true });
+            if (!authResult?.accessToken || !authResult?.user?.username) {
+                throw new Error("Pi 로그인이 확인되지 않았습니다. 다시 로그인해주세요.");
             }
             return authResult;
         }
@@ -2151,8 +2156,11 @@ html, body {
         let alarmList = [];           // 💡 가짜 알림 샘플을 비우고 실시간 알림을 담을 배열
         let archiveDataList = [];
 
-        let relayMockList = JSON.parse(localStorage.getItem('saved_relay_list')) || [];
-        let creatorMockList = JSON.parse(localStorage.getItem('saved_creator_list')) || [];
+        let relayMockList = [];
+        let creatorMockList = [];
+        // DB 목록은 응답이 오기 전까지 0건으로 표시하지 않습니다.
+        let relayListLoadState = 'loading';
+        let creatorListLoadState = 'loading';
 
         // ==========================================
         // 🌍 I18N (6개 언어: ko, en, zh-CN, id, es, vi) - Step 1 Core Engine
@@ -5640,9 +5648,9 @@ html, body {
             if (relayHubCards[1]) {
                 const divs = relayHubCards[1].querySelectorAll('div');
                 const writeCount = Array.isArray(relayMockList) ? relayMockList.filter(i => i && !i.isBlind && i.phase === 'write').length : 0;
-                const curBadge = (Array.isArray(relayMockList) && relayMockList.length > 0)
-                    ? t('count_in_progress', { count: writeCount })
-                    : (document.getElementById('relayWriteCountBadge')?.innerText || '불러오는 중...');
+                const curBadge = relayListLoadState === 'loading' ? '불러오는 중...'
+                    : relayListLoadState === 'error' ? '불러오기 실패'
+                    : t('count_in_progress', { count: writeCount });
                 if (divs[1]) divs[1].innerHTML = `${t('relay_write_list_btn')} <br>(<span id="relayWriteCountBadge">${curBadge}</span>)`;
                 if (divs[2]) divs[2].innerText = t('relay_write_list_sub');
                 if (divs[3]) divs[3].innerText = t('relay_write_list_go');
@@ -5650,9 +5658,9 @@ html, body {
             if (relayHubCards[2]) {
                 const divs = relayHubCards[2].querySelectorAll('div');
                 const voteCount = Array.isArray(relayMockList) ? relayMockList.filter(i => i && !i.isBlind && i.phase === 'vote').length : 0;
-                const curBadge = (Array.isArray(relayMockList) && relayMockList.length > 0)
-                    ? t('count_in_progress', { count: voteCount })
-                    : (document.getElementById('relayVoteCountBadge')?.innerText || '불러오는 중...');
+                const curBadge = relayListLoadState === 'loading' ? '불러오는 중...'
+                    : relayListLoadState === 'error' ? '불러오기 실패'
+                    : t('count_in_progress', { count: voteCount });
                 if (divs[1]) divs[1].innerHTML = `${t('relay_vote_list_btn')} <br>(<span id="relayVoteCountBadge">${curBadge}</span>)`;
                 if (divs[2]) divs[2].innerText = t('relay_vote_list_sub');
                 if (divs[3]) divs[3].innerText = t('relay_vote_list_go');
@@ -5699,7 +5707,7 @@ html, body {
             }
             if (creatorHubCards[1]) {
                 const divs = creatorHubCards[1].querySelectorAll('div');
-                const curBadge = document.getElementById('creatorListCountBadge')?.innerText || '0';
+                const curBadge = creatorListLoadState === 'loading' ? '불러오는 중...' : creatorListLoadState === 'error' ? '불러오기 실패' : t('count_serializing', { count: creatorMockList.filter(item => !item.isBlind).length });
                 if (divs[1]) divs[1].innerHTML = `${t('creator_list_btn')}<br>(<span id="creatorListCountBadge">${curBadge}</span>)`;
                 if (divs[2]) divs[2].innerText = t('creator_list_sub');
                 if (divs[3]) divs[3].innerText = t('creator_list_go');
@@ -6054,7 +6062,9 @@ function getNationCode(selectElementId) {
             const activeCreators = creatorMockList.filter(item => !item.isBlind);
             const badge = document.getElementById('creatorListCountBadge');
             if (badge) {
-                badge.innerText = t('count_serializing', { count: activeCreators.length });
+                badge.innerText = creatorListLoadState === 'loading' ? '불러오는 중...'
+                    : creatorListLoadState === 'error' ? '불러오기 실패'
+                    : t('count_serializing', { count: activeCreators.length });
             }
         }
 
@@ -6105,7 +6115,7 @@ function getNationCode(selectElementId) {
 
             // 3. 투표 기록 영구 저장
             localStorage.setItem(voteCheckKey, "true");
-            localStorage.setItem('saved_relay_list', JSON.stringify(relayMockList));
+
             const selectedCandidateId = candidate
                 ? (candidate._id || candidate.id || '')
                 : '';
@@ -6126,7 +6136,7 @@ function getNationCode(selectElementId) {
     .then(data => {
         if (data && data.success && data.data && candidate && typeof data.votes === 'number') {
             candidate.votes = data.votes;
-            localStorage.setItem('saved_relay_list', JSON.stringify(relayMockList));
+
             if (typeof renderVoteCandidateList === 'function') {
                 renderVoteCandidateList(targetRelay);
             }
@@ -6551,19 +6561,17 @@ function startRelayCountdown(elementId, deadlineAt, onExpire) {
             signal: controller.signal
         });
         clearTimeout(timeoutId);
+        if (!response.ok) throw new Error(`Relay list HTTP ${response.status}`);
         const result = await response.json();
+        if (!result.success || !Array.isArray(result.data)) throw new Error('Relay list response is invalid');
 
         if (result.success && Array.isArray(result.data)) {
-            const existingList = JSON.parse(localStorage.getItem('saved_relay_list')) || [];
             relayMockList = result.data.map(item => {
                 const id = item.relayId || item._id;
-                const found = existingList.find(e => e.id === id);
 
                 const rawChapters = (Array.isArray(item.chapters) && item.chapters.length > 0)
                     ? item.chapters
-                    : (found && found.chapters && found.chapters.length > 0
-                        ? found.chapters
-                        : [{ ch: 1, title: item.subtitle || item.title, author: item.creatorName || currentUserId, content: item.content || '', reportCount: 0, isBlind: false }]);
+                    : [{ ch: 1, title: item.subtitle || item.title, author: item.creatorName || currentUserId, content: item.content || '', reportCount: 0, isBlind: false }];
 
                 const normalizedChapters = rawChapters.map(c => {
                     const chReportCount = Number(c.reportCount || 0);
@@ -6591,7 +6599,7 @@ function startRelayCountdown(elementId, deadlineAt, onExpire) {
                 }
 
                 const maxCh = Math.max(...normalizedChapters.map(c => Number(c.ch) || 1));
-                const phase = item.phase || (found && found.phase) || 'write';
+                const phase = item.phase || 'write';
                 const computedCurrentCh = getRelayActiveChapter({
                     ...item,
                     chapters: normalizedChapters,
@@ -6607,34 +6615,26 @@ function startRelayCountdown(elementId, deadlineAt, onExpire) {
                     subtitle: item.subtitle || '',
                     nation: normalizeNationCode(item.nation),
                     format: item.format || '소설',
-                    progress: item.progress || (found && found.progress) || '0/10 참여중',
+                    progress: item.progress || '0/10 참여중',
                     phase,
                     currentCh: computedCurrentCh,
                     createdAt: (function() {
                         const fromServer = item.createdAt ? new Date(item.createdAt).getTime() : NaN;
                         if (Number.isFinite(fromServer)) return fromServer;
-                        const fromLocal = found && found.createdAt ? new Date(found.createdAt).getTime() : NaN;
-                        if (Number.isFinite(fromLocal)) return fromLocal;
                         return Date.now();
                     })(),
                     writeStartedAt: (function() {
                         const serverWriteStart = item.writeStartedAt ? new Date(item.writeStartedAt).getTime()
                             : (item.writeStartAt ? new Date(item.writeStartAt).getTime() : NaN);
                         if (Number.isFinite(serverWriteStart)) return serverWriteStart;
-                        const localWriteStart = found && found.writeStartedAt ? new Date(found.writeStartedAt).getTime() : NaN;
-                        if (Number.isFinite(localWriteStart)) return localWriteStart;
                         const fromServer = item.createdAt ? new Date(item.createdAt).getTime() : NaN;
                         if (Number.isFinite(fromServer)) return fromServer;
-                        const fromLocal = found && found.createdAt ? new Date(found.createdAt).getTime() : NaN;
-                        if (Number.isFinite(fromLocal)) return fromLocal;
                         return Date.now();
                     })(),
                     voteStartedAt: (function() {
                         const serverVoteStart = item.voteStartedAt ? new Date(item.voteStartedAt).getTime()
                             : (item.voteStartAt ? new Date(item.voteStartAt).getTime() : NaN);
                         if (Number.isFinite(serverVoteStart)) return serverVoteStart;
-                        const localVoteStart = found && found.voteStartedAt ? new Date(found.voteStartedAt).getTime() : NaN;
-                        if (Number.isFinite(localVoteStart)) return localVoteStart;
                         return null;
                     })(),
                     content: item.content || '',
@@ -6673,15 +6673,12 @@ function startRelayCountdown(elementId, deadlineAt, onExpire) {
                 localStorage.setItem('deep_blue_relay_drafts', JSON.stringify(relayDrafts));
             }
         }
+        relayListLoadState = 'loaded';
     } catch (error) {
-        let savedLocalList = JSON.parse(localStorage.getItem('saved_relay_list'));
-        if (!Array.isArray(savedLocalList)) {
-            savedLocalList = [];
-        }
-        relayMockList = savedLocalList;
+        relayListLoadState = 'error';
+        console.warn('⚠️ 스토리 릴레이 목록을 서버에서 불러오지 못했습니다.', error);
     }
 
-    localStorage.setItem('saved_relay_list', JSON.stringify(relayMockList));
     renderRelayListContent();
     updateRelayHubBadges();
     if (typeof renderStudioHistoryList === 'function') renderStudioHistoryList();
@@ -6696,7 +6693,9 @@ async function fetchCreatorList() {
 
         const response = await fetch(`${baseUrl}/api/creator/list`, { signal: controller.signal });
         clearTimeout(timeoutId);
+        if (!response.ok) throw new Error(`Creator list HTTP ${response.status}`);
         const result = await response.json();
+        if (!result.success || !Array.isArray(result.data)) throw new Error('Creator list response is invalid');
         if (result.success && Array.isArray(result.data)) {
             creatorMockList = result.data.map(item => {
                 const rawChapters = Array.isArray(item.chapters) && item.chapters.length > 0
@@ -6727,12 +6726,12 @@ async function fetchCreatorList() {
                 };
             });
         }
+        creatorListLoadState = 'loaded';
     } catch (error) {
-        const savedLocalCreators = JSON.parse(localStorage.getItem('saved_creator_list')) || [];
-        creatorMockList = savedLocalCreators;
+        creatorListLoadState = 'error';
+        console.warn('⚠️ 오리지널 시리즈 목록을 서버에서 불러오지 못했습니다.', error);
     }
 
-    localStorage.setItem('saved_creator_list', JSON.stringify(creatorMockList));
     renderCreatorListViewContent();
     updateCreatorHubBadges();
     if (typeof renderStudioHistoryList === 'function') renderStudioHistoryList();
@@ -6851,7 +6850,6 @@ async function fetchCreatorList() {
     };
 
     creatorMockList.unshift(newCreatorObj);
-    localStorage.setItem('saved_creator_list', JSON.stringify(creatorMockList));
 
     creatorStudioHistory.unshift({ id: newId, title, type: 'creator', status: '연재중', share: '95%' });
     renderStudioHistoryList();
@@ -6993,7 +6991,6 @@ async function fetchCreatorList() {
     };
 
     relayMockList.unshift(newRelayObj);
-    localStorage.setItem('saved_relay_list', JSON.stringify(relayMockList));
 
     if (typeof creatorStudioHistory !== 'undefined') {
         creatorStudioHistory.unshift({
@@ -7068,8 +7065,6 @@ async function fetchCreatorList() {
         targetRelay.phase = 'write';
     }
 
-    localStorage.setItem('saved_relay_list', JSON.stringify(relayMockList));
-
     if (typeof renderRelayListContent === 'function') renderRelayListContent();
     if (typeof updateRelayHubBadges === 'function') updateRelayHubBadges();
     renderAdminContentList();
@@ -7111,6 +7106,7 @@ async function fetchArchiveListFromServer() {
                 const chLen = Number(b.totalCh) || (Array.isArray(b.chapters) ? b.chapters.length : 1);
                 return {
                     id: b.archiveId || String(b._id),
+                    sourceSeriesId: b.sourceSeriesId || ((b.type === 'creator' && String(b.archiveId || '').startsWith('arc_')) ? String(b.archiveId).slice(4) : ''),
                     title: b.title,
                     type: b.type || 'relay',
                     format: b.format || '소설',
@@ -7198,7 +7194,10 @@ function parseArchiveMeta(item) {
             updateRelayHubBadges();
             updateCreatorHubBadges();
 
-            if (window.Pi && typeof window.Pi.authenticate === 'function') {
+            // 앱 접속 시 Pi 인증을 자동으로 시도합니다.
+            // 이미 권한을 승인한 사용자는 별도 로그인 버튼 없이 인증되고,
+            // 최초 사용자/인증 실패 사용자는 게스트 화면으로 계속 진입할 수 있습니다.
+            if (window.Pi && typeof window.Pi.authenticate === 'function' && typeof initPiAuth === 'function') {
                 await initPiAuth({ silent: true });
             }
 
@@ -7298,7 +7297,8 @@ function parseArchiveMeta(item) {
         return null;
     }
 }
-               
+
+
         function syncRewardedEarningsState(rewardValue) {
             const safeReward = Math.max(0, Number(rewardValue) || 0);
             userRewardedPi = safeReward;
@@ -8794,7 +8794,7 @@ function renderRelayListContent() {
     });
 
     if (listChanged) {
-        localStorage.setItem('saved_relay_list', JSON.stringify(relayMockList));
+
         if (typeof updateRelayHubBadges === 'function') updateRelayHubBadges();
     }
 
@@ -8850,7 +8850,7 @@ function renderRelayListContent() {
             const actionMain = isVote ? t('relay_action_vote_main') : t('relay_action_write_main');
             const actionSub = isVote
                 ? t('relay_action_vote_sub')
-                : (isSlotPaidForCurrentCh ? t('relay_action_write_sub_done') : `1.0 ${CURRENCY_UNIT}`);
+                : (isSlotPaidForCurrentCh ? t('relay_action_write_sub_done') : '');
             html += `
                 <div class="relay-list-row-v2" onclick="handleListCardClick('${item.id}')">
                     <div class="relay-list-left">
@@ -8869,7 +8869,7 @@ function renderRelayListContent() {
                     </div>
                     <button type="button" class="relay-list-action-box ${isVote ? 'vote-mode' : ''}" onclick="event.stopPropagation(); handleListCardClick('${item.id}')">
                         <span class="relay-list-action-main">${actionMain}</span>
-                        <span class="relay-list-action-sub">${actionSub}</span>
+                        ${actionSub ? `<span class="relay-list-action-sub">${actionSub}</span>` : ''}
                     </button>
                 </div>
             `;
@@ -9425,9 +9425,44 @@ function renderArchiveList(page) {
                 return;
             }
 
+            let amountToPay = finalPrice;
+            let creditQuote = null;
+            const isOriginalSeriesArchive = String(item.type || '') === 'creator';
+            if (isOriginalSeriesArchive) {
+                if (!piAccessToken) {
+                    const auth = await initPiAuth();
+                    if (!auth || !piAccessToken) return;
+                }
+                const quoteUrl = `${String(BACKEND_URL).replace(/\/+$/, '')}/api/archive/quote?${new URLSearchParams({ archiveId: bookId })}`;
+                const quoteRes = await fetch(quoteUrl, {
+                    cache: 'no-store',
+                    headers: { 'Authorization': `Bearer ${piAccessToken}` }
+                });
+                const quoteData = await quoteRes.json().catch(() => ({}));
+                if (!quoteRes.ok || !quoteData.success) {
+                    alert(quoteData.message || '기존 회차 구매 내역을 확인하지 못했습니다. 잠시 후 다시 시도해주세요.');
+                    return;
+                }
+                creditQuote = quoteData;
+                if (quoteData.fullyOwned || Number(quoteData.amountDuePi) <= 0) {
+                    markArchiveOwnedLocal({ archiveId: bookId, title: bookTitle, userId: currentUserId, forceUnhide: true });
+                    alert('오리지널 시리즈에서 구매한 회차만으로 전체 열람 권한이 충족되었습니다. 추가 결제 없이 읽을 수 있습니다.');
+                    openArchiveChapterReader(item, 1, false);
+                    return;
+                }
+                amountToPay = Number(quoteData.amountDuePi);
+                if (!Number.isFinite(amountToPay) || amountToPay <= 0) {
+                    alert('서버에서 계산한 추가 결제 금액이 올바르지 않습니다.');
+                    return;
+                }
+                if (Number(quoteData.creditPi) > 0) {
+                    alert(`기존 오리지널 회차 구매 ${Number(quoteData.creditPi).toFixed(1)} PI를 인정하여, 블루 아카이브 추가 결제액은 ${amountToPay.toFixed(1)} PI입니다.`);
+                }
+            }
+
             const lengthTag = finalPrice >= 1.0 ? '장편' : '단편';
             await createPiU2APayment({
-                amount: finalPrice,
+                amount: amountToPay,
                 memo: trimMemoToLimit(`Deep Blue Sea 아카이브(${lengthTag}) - ${bookTitle}`),
                 metadata: {
                     purpose: 'archive_book',
@@ -9435,18 +9470,22 @@ function renderArchiveList(page) {
                     archiveId: bookId,
                     bookTitle,
                     bookType: item.type || 'relay',
+                    sourceSeriesId: String(creditQuote?.sourceSeriesId || item.sourceSeriesId || ''),
+                    creditPolicy: isOriginalSeriesArchive ? 'original_episode_offset_v1' : '',
                     userId: currentUserId || '',
                     readerUid: currentPiUid || localStorage.getItem('deep_blue_pi_uid') || currentUserId || '',
-                    grossPi: finalPrice
+                    grossPi: amountToPay,
+                    archiveListPricePi: finalPrice,
+                    episodeCreditPi: Number(creditQuote?.creditPi || 0)
                 },
                 onPaymentSuccess: async () => {
-                    userSpentPi = Number((userSpentPi + finalPrice).toFixed(4));
+                    userSpentPi = Number((userSpentPi + amountToPay).toFixed(4));
                     updateWalletDisplay();
                     markArchiveOwnedLocal({ archiveId: bookId, title: bookTitle, userId: currentUserId, forceUnhide: true });
                     item.views = (Number(item.views) || 0) + 1;
                     item.subscribers = (Number(item.subscribers) || item.views || 1);
                     if (typeof renderArchiveList === 'function') renderArchiveList();
-                    alert(t('alert_archive_purchased', { title: bookTitle, price: finalPrice }));
+                    alert(t('alert_archive_purchased', { title: bookTitle, price: amountToPay }));
                     openArchiveChapterReader(item, 1, false);
                 }
             });
@@ -9652,13 +9691,13 @@ function applyBlindToLocalContent(contentId, parentId = null, targetCh = null, s
     });
 
     if (relayUpdated) {
-        localStorage.setItem('saved_relay_list', JSON.stringify(relayMockList));
+
         if (typeof renderRelayListContent === 'function') renderRelayListContent();
         if (typeof updateRelayHubBadges === 'function') updateRelayHubBadges();
     }
 
     if (creatorUpdated) {
-        localStorage.setItem('saved_creator_list', JSON.stringify(creatorMockList));
+
         if (typeof renderCreatorListViewContent === 'function') renderCreatorListViewContent();
         if (typeof updateCreatorHubBadges === 'function') updateCreatorHubBadges();
     }
@@ -10323,6 +10362,31 @@ function renderAdminContentList() {
             return `relay_draft_${relayId}_ch${chNum}_${userId}`;
         }
 
+
+        // 릴레이 임시원고는 MongoDB 저장을 우선하고, 성공 확인 후에만 로컬 호환 캐시를 갱신합니다.
+        async function persistRelayDraftToServer(payload) {
+            if (!piAccessToken && typeof initPiAuth === 'function') {
+                const authResult = await initPiAuth();
+                if (authResult?.accessToken) piAccessToken = authResult.accessToken;
+            }
+            if (!piAccessToken) {
+                throw new Error(t('alert_login_required') || 'Pi 로그인이 필요합니다.');
+            }
+            const response = await fetch(`${BACKEND_URL}/api/relay/draft`, {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                    'Authorization': `Bearer ${piAccessToken}`
+                },
+                body: JSON.stringify(payload)
+            });
+            const result = await response.json().catch(() => ({}));
+            if (!response.ok || !result?.success) {
+                throw new Error(result?.message || '서버 임시저장에 실패했습니다.');
+            }
+            return result;
+        }
+
         function getActivePiUidForRelay() {
             if (typeof currentPiUid !== 'undefined' && currentPiUid) {
                 return String(currentPiUid).trim();
@@ -10444,7 +10508,6 @@ function renderAdminContentList() {
                     persistPaidRelaySlotLocal(targetRelay, chNum, statusJson, null);
                 }
 
-                localStorage.setItem('saved_relay_list', JSON.stringify(relayMockList));
                 return statusJson;
             } catch (err) {
                 console.warn('슬롯 상태 서버 동기화 보류:', err);
@@ -10488,6 +10551,8 @@ function renderAdminContentList() {
             if (!editorBox || !subInput || !bodyInput) return;
 
             editorBox.style.display = 'block';
+            const listCommentButton = document.getElementById('integratedListCommentRoomButton');
+            if (listCommentButton) listCommentButton.style.display = 'none';
 
             const v = getRelayViewerIdentity();
             const draftKeys = [];
@@ -10587,7 +10652,6 @@ function renderAdminContentList() {
                 const updatedCount = (targetRelay.slots || []).filter(s => Number(s.ch) === targetCh).length;
                 persistPaidRelaySlotLocal(targetRelay, targetCh, null, { free: true, author: currentUserId, piUid: activePiUid });
                 targetRelay.progress = serverRelayData.progress || `${updatedCount}/${maxSlots} 참여중`;
-                localStorage.setItem('saved_relay_list', JSON.stringify(relayMockList));
 
                 alert(t("alert_slot_secured", { cur: updatedCount, max: maxSlots }));
                 renderRelayListContent();
@@ -10614,7 +10678,8 @@ function renderAdminContentList() {
                 alert(t('alert_draft_body_max', { max: CONTENT_LIMITS.STORY_BODY_MAX.toLocaleString() }));
                 return;
             }
-            if (!sanitizeInputText(rawBody, { preserveNewlines: true })) {
+            const content = sanitizeInputText(rawBody, { preserveNewlines: true });
+            if (!content) {
                 alert(t('alert_draft_body_empty'));
                 return;
             }
@@ -10623,59 +10688,41 @@ function renderAdminContentList() {
                 return;
             }
             const subtitle = sanitizeInputText(rawSub, { preserveNewlines: false });
-            const content = sanitizeInputText(rawBody, { preserveNewlines: true });
-
-            localStorage.setItem(getRelayDraftKey(relayId, targetCh, currentUserId), JSON.stringify({
-                relayId,
-                ch: targetCh,
-                subtitle,
-                content,
-                updatedAt: Date.now()
-            }));
-
-            if (Array.isArray(targetRelay.slots)) {
-                const localSlot = targetRelay.slots.find(s => Number(s.ch) === Number(targetCh) && s.author === currentUserId);
-                if (localSlot) {
-                    localSlot.draftSubtitle = subtitle;
-                    localSlot.draftContent = content;
-                    localSlot.updatedAt = new Date().toISOString();
-                    localStorage.setItem('saved_relay_list', JSON.stringify(relayMockList));
-                }
-            }
-
-            if (typeof relayDrafts !== 'undefined' && Array.isArray(relayDrafts)) {
-                relayDrafts = relayDrafts.filter(
-                    d => !(d.relayId === relayId && Number(d.ch || targetCh) === Number(targetCh) && (d.author || currentUserId) === currentUserId)
-                );
-                relayDrafts.unshift({
-                    relayId,
-                    ch: targetCh,
-                    author: currentUserId,
-                    subtitle: subtitle || '무제 소제목',
-                    content,
-                    time: new Date().toLocaleString()
-                });
-                localStorage.setItem('deep_blue_relay_drafts', JSON.stringify(relayDrafts));
-                if (typeof renderStudioHistoryList === 'function') renderStudioHistoryList();
-            }
 
             try {
-                await fetch(`${BACKEND_URL}/api/relay/draft`, {
-                    method: 'POST',
-                    headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify({
-                        relayId,
-                        ch: targetCh,
-                        author: currentUserId || 'Pioneer',
-                        subtitle,
-                        content
-                    })
+                await persistRelayDraftToServer({
+                    relayId,
+                    ch: targetCh,
+                    author: currentUserId || 'Pioneer',
+                    subtitle,
+                    content
                 });
-            } catch (err) {
-                console.warn('임시저장 서버 동기화 보류:', err);
-            }
 
-            alert(t("alert_draft_saved_inline"));
+                // 서버 저장 성공 후에만 구형 화면/작업실과의 호환 캐시를 갱신합니다.
+                const draftRecord = {
+                    relayId, ch: targetCh, subtitle, content, updatedAt: Date.now()
+                };
+                localStorage.setItem(getRelayDraftKey(relayId, targetCh, currentUserId), JSON.stringify(draftRecord));
+                if (Array.isArray(targetRelay.slots)) {
+                    const localSlot = targetRelay.slots.find(s => Number(s.ch) === Number(targetCh) && s.author === currentUserId);
+                    if (localSlot) {
+                        localSlot.draftSubtitle = subtitle;
+                        localSlot.draftContent = content;
+                        localSlot.updatedAt = new Date().toISOString();
+
+                    }
+                }
+                if (typeof relayDrafts !== 'undefined' && Array.isArray(relayDrafts)) {
+                    relayDrafts = relayDrafts.filter(d => !(d.relayId === relayId && Number(d.ch || targetCh) === Number(targetCh) && (d.author || currentUserId) === currentUserId));
+                    relayDrafts.unshift({ relayId, ch: targetCh, author: currentUserId, subtitle: subtitle || '무제 소제목', content, time: new Date().toLocaleString() });
+                    localStorage.setItem('deep_blue_relay_drafts', JSON.stringify(relayDrafts));
+                    if (typeof renderStudioHistoryList === 'function') renderStudioHistoryList();
+                }
+                alert(t('alert_draft_saved_inline'));
+            } catch (err) {
+                console.error('릴레이 임시저장 실패:', err);
+                alert(err.message || '서버 저장에 실패했습니다. 네트워크 연결을 확인한 뒤 다시 시도해주세요.');
+            }
         }
 
         async function submitInlineRelayDraft() {
@@ -10716,6 +10763,14 @@ function renderAdminContentList() {
             }
             const content = contentCheck.value;
 
+            if (submitInlineRelayDraft._busy) return;
+            submitInlineRelayDraft._busy = true;
+            const submitButton = document.getElementById('btn-inline-submit');
+            if (submitButton) {
+                submitButton.disabled = true;
+                submitButton.textContent = '제출 중...';
+            }
+
             let syncedServerRelay = null;
             try {
                 const submitRes = await fetch(`${BACKEND_URL}/api/relay/submit`, {
@@ -10725,16 +10780,24 @@ function renderAdminContentList() {
                         relayId,
                         ch: targetCh,
                         subtitle,
-                        author: currentUserId || 'Pioneer',
+                        author: currentUserId,
                         content
                     })
                 });
                 const submitData = await submitRes.json().catch(() => ({}));
-                if (submitRes.ok && submitData && submitData.success && submitData.data) {
-                    syncedServerRelay = submitData.data;
+                if (!submitRes.ok || !submitData || submitData.success !== true || !submitData.data) {
+                    throw new Error(submitData.message || `서버 제출 실패 (HTTP ${submitRes.status})`);
                 }
+                syncedServerRelay = submitData.data;
             } catch (err) {
-                console.warn('제출 서버 동기화 보류:', err);
+                console.error('릴레이 최종 제출 실패:', err);
+                alert(err.message || '서버 제출에 실패했습니다. 임시저장 내용은 유지됩니다. 잠시 후 다시 시도해주세요.');
+                submitInlineRelayDraft._busy = false;
+                if (submitButton) {
+                    submitButton.textContent = '제출하기';
+                    submitButton.disabled = false;
+                }
+                return;
             }
 
             if (syncedServerRelay && Array.isArray(syncedServerRelay.chapters)) {
@@ -10799,7 +10862,6 @@ function renderAdminContentList() {
                     mySlot.draftFinalProposal = false;
                 }
             }
-            localStorage.setItem('saved_relay_list', JSON.stringify(relayMockList));
 
             if (!creatorStudioHistory.some(h => h.id === relayId && h.ch === targetCh)) {
                 creatorStudioHistory.unshift({
@@ -10814,6 +10876,7 @@ function renderAdminContentList() {
             }
 
             alert(t("alert_cand_submitted", { ch: targetCh }));
+            submitInlineRelayDraft._busy = false;
             handleListCardClick(relayId);
             renderRelayListContent();
         }
@@ -10831,7 +10894,6 @@ function renderAdminContentList() {
         await syncRelaySlotStatusWithServer(targetRelay, initialWritingCh);
         processRelayLifecycle(targetRelay, Date.now());
     }
-    localStorage.setItem('saved_relay_list', JSON.stringify(relayMockList));
 
     const maxSlots = Number(targetRelay.maxSlots) || MAX_RELAY_SLOTS;
     document.getElementById('activeRelayId').value = targetRelay.id;
@@ -10847,7 +10909,6 @@ function renderAdminContentList() {
     const isVoteMode = (targetRelay.phase === 'vote' || currentParticipants >= maxSlots);
 
     targetRelay.progress = `${currentParticipants}/${maxSlots} 참여중`;
-    localStorage.setItem('saved_relay_list', JSON.stringify(relayMockList));
 
     const phaseNotice = document.getElementById('integratedPhaseNotice');
     if (phaseNotice) {
@@ -10869,8 +10930,10 @@ function renderAdminContentList() {
             : [];
         const draftEntries = [];
         chapterSlots.forEach(s => {
+            const isMyOwnSlot = String(s.author || '') === String(currentUserId || '') ||
+                (currentPiUid && String(s.piUid || '') === String(currentPiUid));
             const alreadyInCandidates = candidates.some(c => matchesRelayViewer(c, { author: s.author, piUid: s.piUid }));
-            if (!alreadyInCandidates && s.status !== 'submitted') {
+            if (!isMyOwnSlot && !alreadyInCandidates && s.status !== 'submitted') {
                 let localDraftSub = '';
                 try {
                     const rawLocal = localStorage.getItem(getRelayDraftKey(targetRelay.id, targetWritingCh, s.author || s.piUid));
@@ -10929,37 +10992,33 @@ function renderAdminContentList() {
     const alreadySubmittedByMe = candidates.some(c => matchesRelayViewer(c));
     const slotSecuredByMe = hasReservedRelaySlot(targetRelay, targetWritingCh);
     const inlineEditor = document.getElementById('integratedInlineEditor');
+    const listCommentButton = document.getElementById('integratedListCommentRoomButton');
+    const setListCommentButtonVisible = (visible) => {
+        if (listCommentButton) listCommentButton.style.display = visible ? 'block' : 'none';
+    };
 
     if (isVoteMode) {
+        setListCommentButtonVisible(true);
         btnContainer.innerHTML = '';
         if (inlineEditor) inlineEditor.style.display = 'none';
     } else if (alreadySubmittedByMe) {
+        setListCommentButtonVisible(true);
         btnContainer.innerHTML = `
             <div style="display:flex; flex-direction:column; gap:4px; padding:10px 12px; border-radius:10px; background:rgba(74,222,128,0.12); border:1px solid var(--success-green); color:var(--success-green);">
                 <div style="display:flex; align-items:center; justify-content:space-between; gap:8px; font-size:0.82rem; font-weight:800;">
                     <span>${escapeHtml(t('js_already_submitted_ch'))}</span>
                     <span>${escapeHtml(t('js_status_ch_done', { ch: targetWritingCh }))}</span>
                 </div>
-                <div style="font-size:0.74rem; color:var(--text-bright); opacity:0.9;">
-                    ${escapeHtml(t('relay_action_write_done'))} · ${escapeHtml(t('js_status_slot', { ch: targetWritingCh }))}
-                </div>
             </div>
         `;
         if (inlineEditor) inlineEditor.style.display = 'none';
     } else if (slotSecuredByMe) {
-        btnContainer.innerHTML = `
-            <div style="display:flex; flex-direction:column; gap:4px; padding:10px 12px; border-radius:10px; background:rgba(74,222,128,0.12); border:1px solid var(--success-green); color:var(--success-green);">
-                <div style="display:flex; align-items:center; justify-content:space-between; gap:8px; font-size:0.82rem; font-weight:800;">
-                    <span>${escapeHtml(t('relay_action_write_done'))}</span>
-                    <span>${escapeHtml(t('js_status_slot', { ch: targetWritingCh }))}</span>
-                </div>
-                <div style="font-size:0.74rem; color:var(--text-bright); opacity:0.9;">
-                    ${escapeHtml(t('relay_action_write_sub_done'))} (1.0 ${escapeHtml(CURRENCY_UNIT)}) · ${escapeHtml(t('js_ch_num', { ch: targetWritingCh }))}
-                </div>
-            </div>
-        `;
+        // 슬롯 확보 안내 카드는 중복 정보이므로 표시하지 않고 바로 글쓰기 화면을 연다.
+        setListCommentButtonVisible(false);
+        btnContainer.innerHTML = '';
         openInlineWriterWithDraft(targetRelay, targetWritingCh);
     } else {
+        setListCommentButtonVisible(true);
         btnContainer.innerHTML = `<button class="btn btn-primary" style="width:100%; margin:0;" onclick="joinRelaySlotWithPayment('${targetRelay.id}')">${t('js_join_relay_btn', { unit: CURRENCY_UNIT, cur: currentParticipants, max: maxSlots })}</button>`;
         if (inlineEditor) inlineEditor.style.display = 'none';
     }
@@ -11220,13 +11279,13 @@ function renderAdminContentList() {
     openModal('writerModal');
 }
              
-        function saveRelayDraft() {
+        async function saveRelayDraft() {
             const relayId = document.getElementById('activeRelayId').value;
             const rawSub = document.getElementById('writerSubtitleInput').value || '';
             const rawBody = document.getElementById('writerInputContent').value || '';
             const targetRelay = relayMockList.find(r => r.id === relayId);
             const targetCh = targetRelay ? getRelayActiveChapter(targetRelay) : 2;
-            
+
             if (Array.from(rawSub).length > CONTENT_LIMITS.STORY_TITLE_MAX) {
                 alert(t('alert_draft_sub_max', { max: CONTENT_LIMITS.STORY_TITLE_MAX }));
                 return;
@@ -11235,7 +11294,8 @@ function renderAdminContentList() {
                 alert(t('alert_draft_body_max', { max: CONTENT_LIMITS.STORY_BODY_MAX.toLocaleString() }));
                 return;
             }
-            if (!sanitizeInputText(rawBody, { preserveNewlines: true })) {
+            const content = sanitizeInputText(rawBody, { preserveNewlines: true });
+            if (!content) {
                 alert(t('alert_draft_body_empty'));
                 return;
             }
@@ -11244,36 +11304,33 @@ function renderAdminContentList() {
                 return;
             }
             const subtitle = sanitizeInputText(rawSub, { preserveNewlines: false });
-            const content = sanitizeInputText(rawBody, { preserveNewlines: true });
 
-            localStorage.setItem(getRelayDraftKey(relayId, targetCh, currentUserId), JSON.stringify({
-                relayId,
-                ch: targetCh,
-                subtitle,
-                content,
-                updatedAt: Date.now()
-            }));
+            try {
+                await persistRelayDraftToServer({
+                    relayId,
+                    ch: targetCh,
+                    author: currentUserId || 'Pioneer',
+                    subtitle,
+                    content
+                });
 
-            relayDrafts = relayDrafts.filter(
-                d => !(d.relayId === relayId && Number(d.ch || targetCh) === Number(targetCh) && (d.author || currentUserId) === currentUserId)
-            );
-            relayDrafts.unshift({
-                relayId,
-                ch: targetCh,
-                author: currentUserId,
-                subtitle: subtitle || '무제 소제목',
-                content,
-                time: new Date().toLocaleString()
-            });
+                const draftRecord = { relayId, ch: targetCh, subtitle, content, updatedAt: Date.now() };
+                localStorage.setItem(getRelayDraftKey(relayId, targetCh, currentUserId), JSON.stringify(draftRecord));
+                relayDrafts = (Array.isArray(relayDrafts) ? relayDrafts : []).filter(
+                    d => !(d.relayId === relayId && Number(d.ch || targetCh) === Number(targetCh) && (d.author || currentUserId) === currentUserId)
+                );
+                relayDrafts.unshift({ relayId, ch: targetCh, author: currentUserId, subtitle: subtitle || '무제 소제목', content, time: new Date().toLocaleString() });
+                localStorage.setItem('deep_blue_relay_drafts', JSON.stringify(relayDrafts));
 
-            // 💡 로컬스토리지에 즉시 영구 반영
-            localStorage.setItem('deep_blue_relay_drafts', JSON.stringify(relayDrafts));
-
-            alert(t("alert_draft_saved_studio"));
-            closeModal('writerModal');
-            renderStudioHistoryList();
+                alert(t('alert_draft_saved_studio'));
+                closeModal('writerModal');
+                renderStudioHistoryList();
+            } catch (err) {
+                console.error('작업실 임시저장 실패:', err);
+                alert(err.message || '서버 저장에 실패했습니다. 네트워크 연결을 확인한 뒤 다시 시도해주세요.');
+            }
         }
-        
+
         // 📝 임시저장된 원고를 다시 작업실(인라인 에디터)로 불러오기
         function loadDraftToWriter(draftIdx) {
     const draft = relayDrafts[draftIdx];
@@ -11622,8 +11679,6 @@ async function executeActualWriterSubmission(relayId, subtitle, content) {
         renderStudioHistoryList();
     }
 
-    localStorage.setItem('saved_relay_list', JSON.stringify(relayMockList));
-
     userSpentPi += 1.0;
     currentBalance -= 1.0;
     updateWalletDisplay();
@@ -11744,6 +11799,10 @@ function requestChapterPaymentPi(metadata = {}) {
             reject(new Error('Pi 브라우저 또는 Pi SDK가 로드되지 않았습니다.'));
             return;
         }
+        if (!piAccessToken || !currentUserId || !currentPiUid) {
+            reject(new Error('Pi 로그인이 필요합니다. 다시 로그인한 뒤 이용해주세요.'));
+            return;
+        }
 
         const paymentData = {
             amount: 0.1,
@@ -11762,7 +11821,7 @@ function requestChapterPaymentPi(metadata = {}) {
                 try {
                     const res = await fetch(`${BACKEND_URL}/api/payments/approve`, {
                         method: 'POST',
-                        headers: { 'Content-Type': 'application/json' },
+                        headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer ${piAccessToken}` },
                         body: JSON.stringify({
                             paymentId,
                             metadata: paymentData.metadata
@@ -11781,7 +11840,7 @@ function requestChapterPaymentPi(metadata = {}) {
                 try {
                     const res = await fetch(`${BACKEND_URL}/api/payments/complete`, {
                         method: 'POST',
-                        headers: { 'Content-Type': 'application/json' },
+                        headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer ${piAccessToken}` },
                         body: JSON.stringify({
                             paymentId,
                             txid,
@@ -11897,6 +11956,13 @@ async function checkEpisodePurchased({ seriesId, seriesTitle, episodeNumber, use
                 }
                 const activeUser = typeof currentUserId !== 'undefined' ? currentUserId : '';
                 const activePiUid = currentPiUid || localStorage.getItem('deep_blue_pi_uid') || '';
+                if (!activeUser || !activePiUid || !piAccessToken) {
+                    throw new Error('Pi 로그인이 확인되지 않았습니다.');
+                }
+                if (targetCreator && String(targetCreator.author || '').trim().toLowerCase() === String(activeUser).trim().toLowerCase()) {
+                    alert('본인이 등록한 작품은 무료로 열람할 수 있습니다.');
+                    return;
+                }
                 await requestChapterPaymentPi({
                     type: 'original_episode',
                     purpose: 'original_episode',
@@ -12087,8 +12153,6 @@ async function submitCreatorContinueChapter() {
             ? new Date(serverSeries.completedAt).getTime()
             : (targetCreator.completedAt || Date.now());
     }
-
-    localStorage.setItem('saved_creator_list', JSON.stringify(creatorMockList));
 
     if (subtitleInput) subtitleInput.value = '';
     if (contentInput) {
@@ -12299,9 +12363,10 @@ async function submitCreatorContinueChapter() {
 
             const writeBadge = document.getElementById('relayWriteCountBadge');
             const voteBadge = document.getElementById('relayVoteCountBadge');
+            const loadingText = relayListLoadState === 'loading' ? '불러오는 중...' : '불러오기 실패';
 
-            if (writeBadge) writeBadge.innerText = t('count_in_progress', { count: writeList.length });
-            if (voteBadge) voteBadge.innerText = t('count_in_progress', { count: voteList.length });
+            if (writeBadge) writeBadge.innerText = relayListLoadState === 'loaded' ? t('count_in_progress', { count: writeList.length }) : loadingText;
+            if (voteBadge) voteBadge.innerText = relayListLoadState === 'loaded' ? t('count_in_progress', { count: voteList.length }) : loadingText;
         }
 
         freeBoardPosts = [];
@@ -12868,7 +12933,7 @@ function rateArchiveBook(score) {
                             slot.draftSubtitle = '';
                             slot.draftContent = '';
                         }
-                        localStorage.setItem('saved_relay_list', JSON.stringify(relayMockList));
+
                     }
                 }
             }
@@ -12897,7 +12962,7 @@ function rateArchiveBook(score) {
                         s.draftSubtitle = '';
                         s.draftContent = '';
                     });
-                    localStorage.setItem('saved_relay_list', JSON.stringify(relayMockList));
+
                 }
             }
             if (typeof renderStudioHistoryList === 'function') {
@@ -12969,27 +13034,32 @@ function rateArchiveBook(score) {
         }
 
         function openWorkCommentModal(context) {
-            const workId = context.workId || activeArchiveReaderItem?.id || 'work';
-            const workTitle = context.workTitle || activeArchiveReaderItem?.title || '작품';
-            const creatorAuthor = context.creatorAuthor || activeArchiveReaderItem?.creatorName || '';
-            activeCommentRoomContext = { workId, workTitle, creatorAuthor };
+            const workId = String(context?.workId || activeArchiveReaderItem?.id || 'work');
+            const workTitle = context?.workTitle || activeArchiveReaderItem?.title || '작품';
+            const creatorAuthor = context?.creatorAuthor || activeArchiveReaderItem?.creatorName || activeArchiveReaderItem?.author || '';
+            const workType = String(context?.workType || 'archive').toLowerCase();
+
+            activeCommentRoomContext = { workType, workId, workTitle, creatorAuthor };
 
             const titleEl = document.getElementById('commentModalTitle');
             if (titleEl) titleEl.innerText = t("js_comment_room_fmt", { title: workTitle });
 
-            renderWorkCommentsList();
             const modal = document.getElementById('chapterCommentModal');
             if (modal) {
                 modal.style.zIndex = '10550';
                 openModal('chapterCommentModal');
             }
+
+            // Always load the shared comments from MongoDB, not only this browser's localStorage.
+            renderWorkCommentsList();
         }
 
         function openActiveRelayCommentRoom() {
             const relayId = document.getElementById('activeRelayId')?.value || '';
-            const rel = relayMockList.find(r => r.id === relayId);
+            const rel = relayMockList.find(r => String(r.id) === String(relayId));
             if (!rel) return;
             openWorkCommentModal({
+                workType: 'relay',
                 workId: rel.id,
                 workTitle: rel.title,
                 creatorAuthor: rel.creatorName || ''
@@ -13000,6 +13070,7 @@ function rateArchiveBook(score) {
             const title = activeCreatorTitle || document.getElementById('creatorModalTitle')?.innerText || '오리지널 시리즈';
             const series = creatorMockList.find(c => c.title === title);
             openWorkCommentModal({
+                workType: 'creator',
                 workId: series?.id || title,
                 workTitle: series?.title || title,
                 creatorAuthor: series?.author || ''
@@ -13009,27 +13080,55 @@ function rateArchiveBook(score) {
         function openChapterCommentModal() {
             if (!activeArchiveReaderItem) return;
             openWorkCommentModal({
+                workType: 'archive',
                 workId: activeArchiveReaderItem.id,
                 workTitle: activeArchiveReaderItem.title,
                 creatorAuthor: activeArchiveReaderItem.creatorName || activeArchiveReaderItem.author || ''
             });
         }
 
-        function renderWorkCommentsList() {
+        async function renderWorkCommentsList() {
             const commentListContainer = document.getElementById('chapterCommentListContainer');
-            if (!commentListContainer || !activeCommentRoomContext) return;
+            const ctx = activeCommentRoomContext;
+            if (!commentListContainer || !ctx) return;
 
-            const list = getStoredWorkComments(activeCommentRoomContext.workId, activeCommentRoomContext.workTitle);
-            if (list.length === 0) {
-                commentListContainer.innerHTML = `<div style="text-align:center; color:var(--text-sub); padding:16px; font-size:0.82rem;">${t("js_no_comments")}</div>`;
-                return;
+            commentListContainer.innerHTML = `<div style="text-align:center; color:var(--text-sub); padding:16px; font-size:0.82rem;">댓글을 불러오는 중입니다...</div>`;
+
+            try {
+                const url = `${BACKEND_URL}/api/work-comments/${encodeURIComponent(ctx.workType)}/${encodeURIComponent(ctx.workId)}`;
+                const response = await fetch(url, { method: 'GET', headers: { 'Accept': 'application/json' } });
+                if (!response.ok) throw new Error(`HTTP ${response.status}`);
+
+                const result = await response.json();
+                if (!result || result.success !== true || !Array.isArray(result.data)) {
+                    throw new Error(result?.message || '댓글 응답 형식이 올바르지 않습니다.');
+                }
+
+                // Ignore a stale response if the user has opened another work's comment room.
+                if (!activeCommentRoomContext ||
+                    activeCommentRoomContext.workType !== ctx.workType ||
+                    String(activeCommentRoomContext.workId) !== String(ctx.workId)) return;
+
+                const comments = result.data;
+                if (comments.length === 0) {
+                    commentListContainer.innerHTML = `<div style="text-align:center; color:var(--text-sub); padding:16px; font-size:0.82rem;">${t("js_no_comments")}</div>`;
+                    return;
+                }
+
+                commentListContainer.innerHTML = comments.map(comment => {
+                    const author = escapeHtml(String(comment.author || 'Pioneer').replace(/\s*ⓒ/g, ''));
+                    const body = escapeHtml(String(comment.text || '')).replace(/\n/g, '<br>');
+                    const rawDate = comment.createdAt || comment.date || '';
+                    const parsedDate = rawDate ? new Date(rawDate) : null;
+                    const dateText = parsedDate && !Number.isNaN(parsedDate.getTime())
+                        ? parsedDate.toLocaleDateString()
+                        : '';
+                    return `<div class="comment-item"><div class="comment-author"><span>${author}</span><span>${escapeHtml(dateText)}</span></div><div>${body}</div></div>`;
+                }).join('');
+            } catch (error) {
+                console.error('댓글 조회 오류:', error);
+                commentListContainer.innerHTML = `<div style="text-align:center; color:var(--text-sub); padding:16px; font-size:0.82rem;">댓글을 불러오지 못했습니다. 네트워크 연결을 확인하고 다시 열어주세요.</div>`;
             }
-            commentListContainer.innerHTML = list.map(c => `
-                <div class="comment-item">
-                    <div class="comment-author"><span>${escapeHtml(String(c.author || '').replace(/\s*ⓒ/g, ''))}</span><span>${escapeHtml(c.date || '')}</span></div>
-                    <div>${c.text}</div>
-                </div>
-            `).join('');
         }
 
         async function submitChapterComment() {
@@ -13044,51 +13143,48 @@ function rateArchiveBook(score) {
                 alert(check.message);
                 return;
             }
-            if (!activeCommentRoomContext && !activeArchiveReaderItem) return;
-
-            const ctx = activeCommentRoomContext || {
-                workId: activeArchiveReaderItem.id,
-                workTitle: activeArchiveReaderItem.title,
-                creatorAuthor: activeArchiveReaderItem.creatorName || ''
-            };
-
-            const isCreator = Boolean(ctx.creatorAuthor && ctx.creatorAuthor === currentUserId);
-            const authorLabel = currentUserId;
-            const commentObj = {
-                id: 'cmt_' + Date.now(),
-                author: authorLabel,
-                date: new Date().toISOString().split('T')[0],
-                ts: Date.now(),
-                text: check.value
-            };
-
-            saveStoredWorkComment(ctx.workId, ctx.workTitle, commentObj);
-
-            const archiveTargetId = String(ctx.workId).startsWith('arc_') ? ctx.workId : `arc_${ctx.workId}`;
-            try {
-                await fetch(`${BACKEND_URL}/api/archive/${encodeURIComponent(archiveTargetId)}/comments`, {
-                    method: 'POST',
-                    headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify({
-                        workId: getCanonicalCommentKey(ctx.workId),
-                        workTitle: ctx.workTitle,
-                        author: authorLabel,
-                        text: check.value
-                    })
-                });
-            } catch (err) {
-                console.warn('⚠️ 댓글 서버 동기화 생략:', err);
+            if (!activeCommentRoomContext) {
+                alert('댓글을 작성할 작품을 먼저 선택해 주세요.');
+                return;
             }
 
-            textInput.value = '';
-            updateCharCounterUI(textInput, 'comment-char-count', 0, CONTENT_LIMITS.COMMENT_MAX, 'btn-submit-comment');
-            renderWorkCommentsList();
-            alert(t("alert_comment_posted"));
+            const ctx = { ...activeCommentRoomContext };
+            const authorLabel = currentUserId || 'Pioneer';
+            const submitButton = document.getElementById('btn-submit-comment');
+            if (submitButton) submitButton.disabled = true;
+
+            try {
+                const url = `${BACKEND_URL}/api/work-comments/${encodeURIComponent(ctx.workType)}/${encodeURIComponent(ctx.workId)}`;
+                const response = await fetch(url, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+                    body: JSON.stringify({ author: authorLabel, text: check.value })
+                });
+
+                let result = {};
+                try { result = await response.json(); } catch (_) {}
+                if (!response.ok || result.success !== true) {
+                    throw new Error(result.message || `HTTP ${response.status}`);
+                }
+
+                textInput.value = '';
+                updateCharCounterUI(textInput, 'comment-char-count', 0, CONTENT_LIMITS.COMMENT_MAX, 'btn-submit-comment');
+                await renderWorkCommentsList();
+                alert(t("alert_comment_posted"));
+            } catch (error) {
+                console.error('댓글 저장 오류:', error);
+                alert(`댓글 저장에 실패했습니다. 다시 시도해 주세요. (${error.message || '오류'})`);
+            } finally {
+                if (submitButton) submitButton.disabled = false;
+            }
         }
 
     
 
 </script>
+
+
+
 
 
 
