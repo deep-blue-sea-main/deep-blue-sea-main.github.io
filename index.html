@@ -2106,9 +2106,50 @@ html, body {
         const PI_SANDBOX_MODE = false;
         const BACKEND_URL = "https://deep-blue-server.onrender.com";
 
+        // MAINNET REVIEW BUILD: read-only preview while the production wallet/backend
+        // is not yet approved and configured. This does NOT switch the backend to Mainnet.
+        const PI_MAINNET_REVIEW_MODE = true;
+        const PI_MAINNET_REVIEW_HOSTS = new Set([
+            'deepbluesea1887.pinet.com',
+            'deep-blue-sea-main.github.io'
+        ]);
+        const IS_MAINNET_REVIEW_HOST = PI_MAINNET_REVIEW_HOSTS.has(PI_HOSTNAME);
+
+        // Prevent this review build from sending mutations to the currently Testnet-backed
+        // Render service. GET/HEAD requests remain available for read-only page data.
+        if (PI_MAINNET_REVIEW_MODE && IS_MAINNET_REVIEW_HOST && typeof window.fetch === 'function') {
+            const originalFetch = window.fetch.bind(window);
+            window.fetch = function(input, init = {}) {
+                const requestUrl = typeof input === 'string' ? input : (input && input.url) || '';
+                let requestMethod = String(init.method || (input && input.method) || 'GET').toUpperCase();
+                let isBackendRequest = false;
+                try {
+                    isBackendRequest = new URL(requestUrl, window.location.href).origin === new URL(BACKEND_URL).origin;
+                } catch (_) {}
+
+                if (isBackendRequest && !['GET', 'HEAD', 'OPTIONS'].includes(requestMethod)) {
+                    console.warn('[MAINNET REVIEW] Blocked backend write request:', requestMethod, requestUrl);
+                    return Promise.resolve(new Response(JSON.stringify({
+                        success: false,
+                        reviewMode: true,
+                        error: 'Mainnet review mode is read-only. Payments and account changes are disabled until the Mainnet backend is approved and configured.'
+                    }), { status: 423, headers: { 'Content-Type': 'application/json' } }));
+                }
+                return originalFetch(input, init);
+            };
+        }
+
         try {
             if (typeof Pi !== "undefined") {
                 Pi.init({ version: "2.0", sandbox: PI_SANDBOX_MODE });
+                // Block Pi U2A payment creation in the Mainnet review build.
+                if (PI_MAINNET_REVIEW_MODE && IS_MAINNET_REVIEW_HOST && typeof Pi.createPayment === 'function') {
+                    Pi.createPayment = function() {
+                        console.warn('[MAINNET REVIEW] Pi payments are disabled until Mainnet approval.');
+                        alert('메인넷 심사 모드에서는 결제가 비활성화되어 있습니다.');
+                        return null;
+                    };
+                }
             }
         } catch (error) {
             console.error("Pi SDK initialization failed:", error);
